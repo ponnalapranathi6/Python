@@ -1,4 +1,4 @@
-## 🐍 Learning Progress
+## 🐍 Python Learning Journey
 
 ### Topics Covered
 - Variables
